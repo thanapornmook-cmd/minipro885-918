@@ -1,0 +1,83 @@
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การวิเคราะห์รูปแบบเชิงพื้นที่ของมหาวิทยาลัยในกรุงเทพมหานครด้วย ESDA</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body bgcolor="#FFF5F8" style="font-family: 'Sarabun', sans-serif;">
+
+    <div style="
+    background-color:D552A3;
+    color:white;
+    padding:30px;
+    text-align:center;
+">
+        <center>
+            <h2>การวิเคราะห์รูปแบบเชิงพื้นที่ของมหาวิทยาลัยในกรุงเทพมหานครด้วย ESDA</h2>
+            <h2>Spatial Pattern Analysis of Universities in Bangkok Metropolitan Area Using ESDA</h2>
+            <h5>รายวิชา GEO441 Spatial Statistic of Analysis GEO442 Spatial database GEO443 Geospatial Visualization
+            </h5>
+        </center>
+    </div>
+
+    <div style="
+background-color:white;
+width:80%;
+margin:30px auto;
+padding:20px;
+border-radius:15px;
+">
+
+        <center>
+            <h3>ผลการวิเคราะห์สถิติเชิงพื้นที่</h3><br>
+        </center>
+        <h4>1. Mean Center & Median Center</h4>
+        <p>ผลการวิเคราะห์พบว่า <b>Mean Center :</b> จุดศูนย์กลางค่าเฉลี่ยของมหาวิทยาลัยทั้งหมด
+            ตั้งอยู่บริเวณเขตปทุมวัน–ราชเทวี ซึ่งเป็นย่านศูนย์กลางเมือง และ <b>Median Center :</b>
+            จุดที่มีระยะทางรวมไปยังมหาวิทยาลัยทุกแห่งน้อยที่สุด อยู่ใกล้กับ Mean Center เยื้องไปทางตะวันตกเล็กน้อย
+            แสดงว่าการกระจายตัวค่อนข้างสมดุล ไม่มี outlier ดึงค่าเฉลี่ยมากนัก
+        </p><br>
+        <center><img src="Layoutmean.png" alt="mean" width="1000"> <br><br></center>
+        <h4>2. Standard Distance & Standard Deviational Ellipse</h4>
+        <p>ผลการวิเคราะห์พบว่า <b>Standard Deviational Ellipse :</b> วงรีวางตัวในแนวตะวันตกเฉียงเหนือ–ตะวันออกเฉียงใต้
+            บ่งบอกว่ามหาวิทยาลัยกระจายตัวตามแนวแกนนี้ สอดคล้องกับทิศทางการขยายตัวของเมืองและแนวรถไฟฟ้า <b>Standard
+                Distance :</b> วงกลมแสดงรัศมีการกระจุกตัวรอบจุดศูนย์กลาง ครอบคลุมพื้นที่ใจกลางเมือง
+            สะท้อนว่ามหาวิทยาลัยส่วนใหญ่กระจุกตัว (clustered) ในย่านศูนย์กลาง และเบาบางลงในเขตชานเมือง
+        </p><br>
+        <center><img src="Layoutstd.png" alt="mean" width="1000"></center>
+        <h4>3. แผนที่แสดงการกระจายตัวของมหาวิทยาลัยในกรุงเทพมหานครเทียบกับความหนาแน่นประชากรและเส้นทางรถไฟฟ้า </h4>
+        <p>ผลการวิเคราะห์พบว่า มหาวิทยาลัยกระจุกตัวหนาแน่นบริเวณกรุงเทพมหานคร ชั้นใน และเบาบางลงเมื่อออกสู่พื้นที่รอบนอก
+            โดยเฉพาะฝั่งตะวันออกที่แทบไม่มีสถาบันตั้งอยู่
+            การกระจุกตัวนี้ซ้อนทับกับพื้นที่ที่มีความหนาแน่นประชากรสูงอย่างชัดเจน
+            แสดงว่าที่ตั้งสถาบันสัมพันธ์กับฐานประชากรหนาแน่น อีกทั้งมหาวิทยาลัยส่วนใหญ่ยังตั้งอยู่ใกล้แนวรถไฟฟ้า BTS และ
+            MRT สะท้อนการเข้าถึงระบบขนส่งมวลชนที่ดี
+        </p><br>
+        <center><img src="Layoutpop.png" alt="mean" width="1000"></center><br><br>
+
+        <center><img src="nna_table.png" alt="mean" width="500"></center>
+    </div>
+
+
+
+
+    <br><br><br>
+
+    <div style="text-align:center;">
+
+        <a href="index.html">
+            <div
+                style="display:inline-block; padding:12px 25px; border:2px solid #C13383; background:#FFF5F8; color:#C13383; border-radius:10px;">
+                ▶ กลับสู่หน้าหลัก
+            </div>
+        </a>
+
+    </div>
+
+    <br>
+</body>
+
+</html>
